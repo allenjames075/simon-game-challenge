@@ -1,0 +1,78 @@
+
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+
+#level-title {
+  font-size: 3rem;
+  margin: 2% 0;
+  color: #FFD700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+
+.btn {
+  margin: 20px;
+  height: 180px;
+  width: 180px;
+  border: 8px solid #fff;
+  border-radius: 25%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+.red {
+  background: linear-gradient(145deg, #ff4b5c, #ff2a2a);
+}
+.green {
+  background: linear-gradient(145deg, #28df99, #1abf6b);
+}
+.blue {
+  background: linear-gradient(145deg, #4dabf5, #2a7fff);
+}
+.yellow {
+  background: linear-gradient(145deg, #f5e04d, #ffd700);
+}
+
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+
+.pressed {
+  transform: scale(0.9);
+  box-shadow: 0 0 25px #fff;
+  opacity: 0.7;
+}
+
+
+.game-over {
+  background-color: #ff4c4c;
+  transition: background-color 0.2s;
+}
+
+
+.btn:active {
+  box-shadow: 0 0 20px #fff inset;
+}
